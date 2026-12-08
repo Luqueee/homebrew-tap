@@ -1,8 +1,8 @@
 class Rexpresence < Formula
   desc "Show Rex terminal activity in Discord Rich Presence"
   homepage "https://github.com/Luqueee/rexpresence"
-  url "https://github.com/Luqueee/rexpresence/archive/refs/tags/v0.7.2.tar.gz"
-  sha256 "4d5e5ac80b9aed15e6b22a534fb01d0cb290e1b95ea04be941bbafac55010d19"
+  url "https://github.com/Luqueee/rexpresence/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "905c4056d116a1689e3df32f8dd591eab3064b5595e24d399db5ade45b8aa9cb"
   license "BSD-4-Clause"
 
   depends_on "go" => :build
